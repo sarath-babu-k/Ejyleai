@@ -15,9 +15,9 @@ const WhyChoose: React.FC = () => {
             <div className="container mx-auto px-6">
                 <div className="grid md:grid-cols-2 gap-12 items-center">
                     <div>
-                        <h2 className="text-4xl md:text-5xl font-bold text-emerald-900">Why Choose Ejyle?</h2>
+                        <h2 className="text-4xl md:text-5xl font-bold text-emerald-900">Why Choose EjyleAI?</h2>
                         <p className="mt-4 text-lg text-emerald-800 leading-relaxed">
-                            Ejyle helps forward-thinking organizations operationalize AI — bridging strategy, systems, and people to build adaptive, insight-driven enterprises that lead with intelligence and scale with purpose.
+                            EjyleAI is an advanced enterprise AI platform designed to help organizations harness the power of artificial intelligence, automation, and data security. Our mission is to simplify complex business challenges through smart, secure, and scalable solutions that empower enterprises to innovate with confidence.
                         </p>
                         <div className="mt-8">
                              <a href="#" className="bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-3 px-8 rounded-md transition-colors text-lg">
@@ -26,11 +26,11 @@ const WhyChoose: React.FC = () => {
                         </div>
                     </div>
                     <div className="space-y-4">
-                        <ListItem>AI That Works, Not Just Talks</ListItem>
-                        <ListItem>Trusted by Global Enterprises and Fast-Moving Innovators</ListItem>
-                        <ListItem>Modular Platforms, Tailored Deployments</ListItem>
-                        <ListItem>Built for Scale. Designed for People.</ListItem>
-                        <ListItem>Ethical, Responsible, and Secure by Design</ListItem>
+                        <ListItem>Enterprise-Grade Security</ListItem>
+                        <ListItem>Future-Ready Innovation</ListItem>
+                        <ListItem>Customizable & Scalable</ListItem>
+                        <ListItem>AI + Human Expertise</ListItem>
+                        <ListItem>Proven Results</ListItem>
                     </div>
                 </div>
             </div>

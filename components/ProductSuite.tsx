@@ -19,10 +19,10 @@ const ProductCard: React.FC<ProductCardProps> = ({ title, description }) => (
 
 const ProductSuite: React.FC = () => {
     const products = [
-        { title: 'SmartAssist', description: 'Your AI-driven Virtual Assistant' },
-        { title: 'SmartFlow', description: 'Low-Code/No-Code Orchestration' },
-        { title: 'SmartSense', description: 'Real-Time Anomaly Detection' },
-        { title: 'SmartTrends', description: 'Predictive Analytics & Forecasting' },
+        { title: 'SmartAssist', description: 'AI-powered business assistant for instant support and workflow automation.' },
+        { title: 'SmartFlow', description: 'Intelligent automation to streamline business processes and enhance productivity.' },
+        { title: 'SmartSense', description: 'Real-time analytics and AI-driven insights for better decision-making.' },
+        { title: 'SmartTrends', description: 'Predictive intelligence to anticipate market shifts and stay ahead.' },
     ];
 
     const partners = [

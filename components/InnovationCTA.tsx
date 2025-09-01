@@ -8,7 +8,7 @@ const InnovationCTA: React.FC = () => {
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800">The Ejyle Way</h2>
           <p className="text-lg text-gray-600 mt-4">
-            At Ejyle, we help enterprises build intelligent, scalable, and ethical digital ecosystems. With expertise in AI, automation, and software engineering, we design solutions that turn data into action and technology into lasting impact.
+            At EjyleAI, we believe in delivering practical, intelligent, and ethical AI. Our approach is built around Innovation First, Human-Centric AI, Collaboration, and Sustainability: empowering people, working alongside your teams, and building AI that is efficient, transparent, and responsible.
           </p>
         </div>
 
@@ -18,7 +18,7 @@ const InnovationCTA: React.FC = () => {
              <div className="relative z-10">
                 <h3 className="text-4xl font-bold">Let's Innovate Together</h3>
                 <p className="mt-4 text-lg text-gray-300 max-w-2xl mx-auto">
-                    Discover how EJYLE Inc. can drive your business forward. We are committed to your success and ready to help you navigate the digital future with confidence.
+                    Discover how EjyleAI can drive your business forward. We are committed to your success and ready to help you navigate the digital future with confidence.
                 </p>
                 <div className="mt-8">
                     <a href="#" className="bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-3 px-8 rounded-md transition-colors text-lg">

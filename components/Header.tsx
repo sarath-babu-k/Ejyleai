@@ -14,7 +14,7 @@ const EjyleLogo: React.FC = () => (
       <div className="w-8 h-8 bg-gradient-to-br from-emerald-400 to-green-600 rounded-full flex items-center justify-center">
         <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
       </div>
-      <span className="text-white text-xl font-bold">EJYLE Inc.</span>
+      <span className="text-white text-xl font-bold">EjyleAI</span>
     </div>
 );
 
@@ -31,7 +31,7 @@ const Header: React.FC = () => {
           <NavItem>Contact Us</NavItem>
         </nav>
         <a href="#" className="bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-2 px-5 rounded-md transition-colors">
-          Let's Talk
+          Book a Demo
         </a>
       </div>
     </header>
